@@ -1,0 +1,22 @@
+$ flutter test
+00:00 +0: loading /tmp/m15267/employee_directory/test/employee_cache_test.dart
+00:00 +0: /tmp/m15267/employee_directory/test/employee_cache_test.dart: reading an empty cache returns null
+00:00 +1: /tmp/m15267/employee_directory/test/employee_cache_test.dart: a written list is read back with the same values
+00:00 +2: /tmp/m15267/employee_directory/test/employee_cache_test.dart: a corrupted cache is ignored instead of crashing
+00:00 +3: loading /tmp/m15267/employee_directory/test/screenshots_test.dart
+00:00 +3: /tmp/m15267/employee_directory/test/screenshots_test.dart: (setUpAll)
+00:00 +3: /tmp/m15267/employee_directory/test/screenshots_test.dart: capture the employee list screen
+00:01 +4: /tmp/m15267/employee_directory/test/screenshots_test.dart: capture the loading indicator
+00:02 +5: /tmp/m15267/employee_directory/test/screenshots_test.dart: capture the details screen
+00:02 +6: /tmp/m15267/employee_directory/test/screenshots_test.dart: capture the cached list on start
+00:02 +7: /tmp/m15267/employee_directory/test/screenshots_test.dart: (tearDownAll)
+00:02 +7: loading /tmp/m15267/employee_directory/test/employee_list_screen_test.dart
+00:03 +7: /tmp/m15267/employee_directory/test/employee_list_screen_test.dart: the empty state invites the first fetch
+00:03 +8: /tmp/m15267/employee_directory/test/employee_list_screen_test.dart: a fetch fills the list and tapping a row opens the details screen
+00:04 +9: /tmp/m15267/employee_directory/test/employee_list_screen_test.dart: a failed fetch shows the friendly error and the retry button
+00:04 +10: /tmp/m15267/employee_directory/test/employee_list_screen_test.dart: cached employees are shown on start, before any fetch
+00:04 +11: loading /tmp/m15267/employee_directory/test/employee_model_test.dart
+00:05 +11: /tmp/m15267/employee_directory/test/employee_model_test.dart: fromJson reads the fields the API sends
+00:05 +12: /tmp/m15267/employee_directory/test/employee_model_test.dart: fromJson survives missing and stringly typed values
+00:05 +13: /tmp/m15267/employee_directory/test/employee_model_test.dart: toJson round-trips through fromJson
+00:05 +14: All tests passed!

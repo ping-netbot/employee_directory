@@ -1,0 +1,22 @@
+name: apply-mini-15267
+on:
+  push:
+    branches: [feature/mini-15267-v1]
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/mini-15267-v1
+      - name: Unpack the project
+        run: |
+          tar -xzf employee_directory.tar.gz
+          rm -f employee_directory.tar.gz .github/workflows/apply-mini-15267.yml
+          git config user.name "ping-netbot"
+          git config user.email "ping-netbot@users.noreply.github.com"
+          git add -A
+          git commit -m "Add the employee directory data handling mini project"
+          git push origin HEAD:feature/mini-15267-v1

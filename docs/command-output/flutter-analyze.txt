@@ -1,0 +1,3 @@
+$ flutter analyze
+Analyzing employee_directory...                                 
+No issues found! (ran in 1.4s)
